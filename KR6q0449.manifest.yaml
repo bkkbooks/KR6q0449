@@ -21,7 +21,7 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0449_000.yaml, hash: 'sha256:a03e0f25d88d4ae708fed06a65167bbcf9468029a258f098a7807fcef6081238'}
+  - {seq: 0, filename: KR6q0449_000.yaml, hash: 'sha256:d990da5b4b21eb338d2db6f4ae66e9ced7a0cff06fdbd1f065892eb35c57578b'}
   - {seq: 1, filename: KR6q0449_001.yaml, hash: 'sha256:44d903ea857db8de42f6582479b1b6575371fcfba81333c60730353fe78d8b91'}
   - {seq: 2, filename: KR6q0449_002.yaml, hash: 'sha256:63faf54270bbe2569fc44c70869056448973113483830d4fa1bcf8ccd5660392'}
   - {seq: 3, filename: KR6q0449_003.yaml, hash: 'sha256:5682b3c6235eaeec89c21023b9a70979db101e43dcb155d71a0251b8460889ba'}
@@ -43,7 +43,7 @@ assets:
   - {seq: 19, filename: KR6q0449_019.yaml, hash: 'sha256:7c49fcfa3b45337a7cf62a08935e7c349f0a5aa2ba815d8524685b78a43e8785'}
   - {seq: 20, filename: KR6q0449_020.yaml, hash: 'sha256:9ab3a94e6847844f68bfdd2e8084269b3fef869bb6fbe93b6e8298e1e440a71b'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0449_000.markers.yaml, hash: 'sha256:e0fbbaa85d1850c569a729e8b63c2d5fc812610dd8f2fa9df80e1128e40b4078'}
+  - {seq: 0, role: markers, filename: assets/KR6q0449_000.markers.yaml, hash: 'sha256:81e5878c9c6b43a6011e1fe940e4160048e2bf70dba6d629b7e869b1b254cb6d'}
   - {seq: 1, role: markers, filename: assets/KR6q0449_001.markers.yaml, hash: 'sha256:476f54aed594c2c157666e29f376b26487b8b2ee98ab8a83e46c1ed9ddde114f'}
   - {seq: 2, role: markers, filename: assets/KR6q0449_002.markers.yaml, hash: 'sha256:0a97c59443b6639554168203e21c0489e2ada3094c33ee147e45f05cbbaa8f06'}
   - {seq: 3, role: markers, filename: assets/KR6q0449_003.markers.yaml, hash: 'sha256:65eb2828e890a7f0f5822a53a483c4ec1839d0cbb32d545c1810275ee8c66d95'}
@@ -69,7 +69,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0449_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -79,7 +79,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0449_J_000-mulu-2
     span:
-    - front
+    - body
     - 0
     - 0
   label: 熊汝學序
@@ -89,7 +89,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0449_J_000-mulu-3
     span:
-    - front
+    - body
     - 322
     - 322
   label: 沈奕瑋序
@@ -99,7 +99,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0449_J_000-mulu-4
     span:
-    - front
+    - body
     - 797
     - 797
   label: 重刻疏
@@ -109,7 +109,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0449_J_000-mulu-5
     span:
-    - front
+    - body
     - 1099
     - 1099
   label: 目錄
@@ -5585,7 +5585,7 @@ table_of_contents:
   label: 行狀
   type: mulu
   level: 1
-hash: sha256:b5610e776d3e479dc886f3d5df21b123cf24d2375c62018ce0977eeec31ba2ac
+hash: sha256:19a2312a3248e6116cea728be04ddb11f86a437ac4d61ed24784aeb3a83d3157
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
